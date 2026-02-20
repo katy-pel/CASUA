@@ -1,0 +1,81 @@
+/* css/tokens.css */
+:root {
+  /* Barvy */
+  --color-blue:        #027aff;
+  --color-blue-hover:  #0062cc;
+  --color-black:       hsl(0, 0%, 20%);
+  --color-gray-60:     hsl(0, 0%, 60%);
+  --color-gray-70:     hsl(0, 0%, 70%);
+  --color-gray-80:     hsl(0, 0%, 80%);
+  --color-gray-95:     hsl(0, 0%, 95%);
+  --color-white:       hsl(0, 0%, 100%);
+  --color-dark-bg:     hsl(0, 0%, 12%);
+  --color-dark-text:   hsl(0, 0%, 85%);
+  --color-overlay:     rgba(0, 0, 0, 0.35);
+
+  /* Fonty */
+  --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+
+  /* Typografická škála */
+  --text-display:  clamp(3rem, 5.5vw, 5rem);
+  --text-h1:       clamp(2.5rem, 4vw, 4rem);
+  --text-h2:       clamp(2rem, 3vw, 3rem);
+  --text-h3:       clamp(1.5rem, 2vw, 2rem);
+  --text-h4:       clamp(1.25rem, 1.5vw, 1.5rem);
+  --text-lead:     clamp(1.05rem, 1.2vw, 1.2rem);
+  --text-body:     1rem;
+  --text-small:    0.875rem;
+  --text-xs:       0.75rem;
+
+  /* Weights */
+  --weight-light:   300;
+  --weight-regular: 400;
+  --weight-medium:  500;
+
+  /* Line heights */
+  --leading-tight:  1.1;
+  --leading-snug:   1.3;
+  --leading-normal: 1.6;
+  --leading-loose:  1.8;
+
+  /* Letter spacing */
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.08em;
+
+  /* Spacing — 8px grid */
+  --space-1:   0.5rem;
+  --space-2:   1rem;
+  --space-3:   1.5rem;
+  --space-4:   2rem;
+  --space-6:   3rem;
+  --space-8:   4rem;
+  --space-12:  6rem;
+  --space-16:  8rem;
+
+  /* Layout */
+  --container-max:     1440px;
+  --container-padding: clamp(1.5rem, 6vw, 8rem);
+  --section-padding-y: clamp(4rem, 8vw, 8rem);
+  --grid-gap:          clamp(1rem, 2vw, 2rem);
+
+  /* Border radius */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-none: 0;
+
+  /* Shadows */
+  --shadow-card:  0 2px 12px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 32px rgba(0, 0, 0, 0.12);
+
+  /* Animace */
+  --duration-fast:   100ms;
+  --duration-base:   150ms;
+  --duration-slow:   300ms;
+  --ease-default:    ease;
+  --ease-out:        cubic-bezier(0.0, 0.0, 0.2, 1);
+  --transition-base:  all var(--duration-base) var(--ease-default);
+  --transition-color: color var(--duration-fast) var(--ease-default),
+                      background-color var(--duration-fast) var(--ease-default);
+}

@@ -1,0 +1,8 @@
+/* css/reset.css */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body { line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img, video { max-width: 100%; height: auto; display: block; }
+ul, ol { list-style: none; }
+a { color: inherit; }
+button { cursor: pointer; border: none; background: none; }
